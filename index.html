@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pexeso - Hra | Školní projekt</title>
+    <link rel="stylesheet" href="CSS.css">
+    <link rel="icon" type="image/x-icon" href="full-moon.png">
+</head>
+<body>
+<header>
+    <h1>Interaktivní Pexeso</h1>
+    <nav><a href="index.html" class="active">Hra</a>
+        <a href="pravidla.html">Pravidla</a>
+        <a href="info.html">O projektu</a>
+    </nav>
+</header>
+<main>
+    <section id="setup-section">
+        <h2>Nastavení hry</h2>
+        <form id="player-form">
+            <label for="username">Jméno hráče:</label>
+            <input type="text" id="username" placeholder="Zadej své jméno" required>
+            <button type="submit">Spustit hru</button>
+        </form>
+        <p id="error-message" class="error"></p>
+    </section>
+    <section id="game-section" class="hidden">
+        <div id="game-info"><p>Hráč: <span id="current-player">-</span></p>
+            <p>Počet tahů: <span id="score-counter">0</span></p><button id="reset-button">Restartovat hru</button>
+        </div>
+        <div id="game-board"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 – Tento web je školní projekt.</p>
+</footer>
+
+<script src="javascript.js"> </script>
+</body>
+</html>
+
